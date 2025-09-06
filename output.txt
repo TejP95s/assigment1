@@ -1,0 +1,29 @@
+tej95@Tej-THINKPAD:~$ mkdir sample
+tej95@Tej-THINKPAD:~$ ls
+sample
+tej95@Tej-THINKPAD:~$ cd sample/
+tej95@Tej-THINKPAD:~/sample$ touch hello.txt
+tej95@Tej-THINKPAD:~/sample$ echo "Hello World" > hello.txt
+tej95@Tej-THINKPAD:~/sample$ cat hello.txt
+Hello World
+tej95@Tej-THINKPAD:~/sample$ mv hello.txt ..
+tej95@Tej-THINKPAD:~/sample$ ls
+tej95@Tej-THINKPAD:~/sample$ cd ..
+tej95@Tej-THINKPAD:~$ ls
+hello.txt  sample
+tej95@Tej-THINKPAD:~$ rmdir sample/
+tej95@Tej-THINKPAD:~$ whoami
+tej95
+tej95@Tej-THINKPAD:~$ nano hello.txt
+tej95@Tej-THINKPAD:~$ nl hello.txt
+     1  Hello World
+     2  more
+     3  34
+     4  efw
+     5  wf
+     6  wef
+     7  wef
+     8  f
+
+tej95@Tej-THINKPAD:~$ grep "efw" hello.txt
+efw
